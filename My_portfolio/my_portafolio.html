@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+    <!--Head-->
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width" />
+        <title>Leslie Sturgill</title>
+        <link rel="stylesheet" type="text/css" href="stylesheet/portafolio.css">
+    </head>
+
+    <!--Body-->
+    <body class="Background">
+
+    <!--Navbar-->
+    <div class="Navbar">
+        <a class="active" href="#Home">Home</a>
+        <a href="#About">About</a>
+        <a href="#GitHub">GitHub</a>
+        <a href="#Contact">Contact</a>
+    </div>
+
+    <!--Breaks inserted to add space between navbar and the first heading-->
+    <br>
+    <br>
+
+    <!--Background video-->
+    <div id="Home">
+        <video autoplay muted loop id="Typing_Video">
+            <source src="images/video/Typing.mp4" type="video/mp4">
+            <!--Display message if video fails to run-->
+            Your browser does not support HTML5 video.
+        </video>
+    </div>
+
+    <!--Video text-->
+    <div class="Video_Text">
+        <h1 class="white-text">Leslie's Portafolio</h1>
+        <strong>
+            <p class="center">
+                <q>This was one of the best parts of being a coder, and an artist: the thrill of being in the middle of creating something delightful. 
+                    <br>It's like the anticipation of eating freshly baked bread after its aroma fills the room.
+                </q>
+                <br> -Dr. Joy Buolamwini
+                <br>
+                <br> My names is Leslie Sturgill. Welcome to my portafolio website. On it, I will tell you about my background and experience.
+                <br>
+                <br>Thank you for stopping by and enjoy!
+            </p>
+        </strong>
+    </div>
+
+    <!--About section-->
+    <div class="Row" id="About">
+        <!--Left column-->
+        <div class="Column_2">
+            <img src="images/software-developer.png" alt="Sofware developer at the desk image">
+        </div>
+    <div class="Column_1">
+        <h1>About</h1>
+        <p>I am a Software Development student with a background as a paralegal. 
+            <br>I am passionate about building innovative solutions and aspire to work on projects that combine technology and law to improve legal services and processes.
+            <br>I am currently enrolled in <a href="https://www.learncodinganywhere.com" target="_blank">The Tech Academy</a>'s Software Developer Boot Camp.
+        </p>
+    </div>
+    </div>
+
+    <!--GitHub section-->
+    <div class="Row" id="GitHub">
+        <!--Left column-->
+        <div class="Column_1">
+            <h1>GitHub</h1>
+            <p>
+                You can view my coding projects on my GitHub profile here:
+                <br>
+                <p class="center"><a href="https://github.com/LeslySturgill/HTML-AND-CSS-PROJECTS" target="_blank">LeslySturgill GitHub</a></p>
+            </p>
+        </div>
+        <!--Right column-->
+        <div class="Column_2">
+            <a href="https://github.com/LeslySturgill/HTML-AND-CSS-PROJECTS" target="_blank"><img src="images/GitHub.png" alt="Git Hub logo"></a>
+        </div>
+    </div>
+
+    <!--Contact section-->
+    <div class="Row" id="Contact">
+        <!--Contact image, left column-->
+        <div class="Column_2 Column_tall">
+            <img src="images/cat-laptop.png" alt="Contact_Image">
+        </div>
+        <!--Contact form, right column-->
+        <div class="Column_1 Column_tall">
+            <h1>Contact</h1>
+            <!--This specifies where and how to send the form data; we are leaving it blak-->
+            <form action="https://formspree.io/f/mvzevorr" method="POST"> 
+                <label>Name:</label>
+                    <input type="text" placeholder="Please enter your name here">
+                <label>Email:</label>
+                    <input type="text" id="Email" name="Email" placeholder="Please enter your email here">
+                <label>Message</label>
+                    <input type="text" id="Message" name="Message"placeholder="Please write your message here">
+                    <input type="submit" value="SUBMIT">
+            </form>
+        </div>
+    </div>
+
+    <!--Footer section-->
+    <footer>
+        <p>
+            <p class="center">&copy Prosper Consulting Inc., <a href="https://www.learncodinganywhere.com/" target="_blank">The Tech Academy</a></p>
+            <br>
+        </p>
+    </footer>
+</body>
+</html>
